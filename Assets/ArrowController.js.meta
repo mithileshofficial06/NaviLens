@@ -1,0 +1,50 @@
+- !<AssetImportMetadata/f70ee853-c75d-4584-8779-83c5c3fe3f58>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> 6f76decd-5b4f-4aaa-8cae-ecfb29888fe2
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> 6f76decd-5b4f-4aaa-8cae-ecfb29888fe2
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    JavaScriptAsset: !<own> bf491ad9-86cb-4e3c-b13d-5a40021cd022
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptAssetData/bf491ad9-86cb-4e3c-b13d-5a40021cd022>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: b93c4d88-8254-41d2-a46b-ea58add2aaf0
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    arriveDistanceMeters: false
+    arrowVisual: false
+    distanceText: false
+    modelYawOffsetDegrees: false
+    updateIntervalSeconds: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - arrowVisual: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      distanceText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      arriveDistanceMeters: !<float> 25.000000
+      updateIntervalSeconds: !<float> 1.000000
+      modelYawOffsetDegrees: !<float> 0.000000
+  ScriptTypes:
+    -
+      {}

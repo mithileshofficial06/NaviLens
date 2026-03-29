@@ -1,0 +1,53 @@
+studioVersion:
+  major: 5
+  minor: 19
+  patch: 2
+  build: 26031623
+  type: Public
+coreVersion: 352
+clientVersion: 13.82
+updateCheckpoint: 92
+sceneId: 0a1ccb1a-fe88-4fbb-9883-e3af3c75fd99
+metaInfo:
+  hints:
+    []
+  tags:
+    []
+  lensName: NaviLens
+  lensDescriptors:
+    []
+  lensApplicableContext:
+    - live_camera
+    - reply_camera
+    - video_chat
+  lensApplicability:
+    - Front
+    - Back
+  lensClientCompatibilities:
+    - Mobile
+    - Web
+  platformBundlesEnabled: false
+  iconHash: ""
+  videoPreviewHash: ""
+  fromTemplateName: Building Your First Lens
+  fromTemplateUrl: Lens Studio 5.19.2.26031623
+  activationCamera: Rear
+  sourceMapEnabled: false
+  shaderCacheInvalidationEnabled: false
+  usingMinClientVersions: false
+  androidMinClientVersion:
+    major: 0
+    minor: 0
+    patch: 0
+    build: 0
+  iOSMinClientVersion:
+    major: 0
+    minor: 0
+    patch: 0
+    build: 0
+  documentId: 9c971159-9957-411d-af37-4bcecb073851
+  originalDocumentId: a653df02-42db-43d2-baf1-f905b548d454
+  packageId: ""
+  packageVersion: ""
+  spkPrivilegeLevel: Generic
+  gluboEnabled: false

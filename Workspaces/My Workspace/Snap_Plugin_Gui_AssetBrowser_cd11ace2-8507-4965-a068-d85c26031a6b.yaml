@@ -1,0 +1,56 @@
+CollapsedEntities:
+  type: stringset
+  value:
+    size: 50
+    values:
+      - AIStoryGenerator.js
+      - ARArrow_Mat.mat
+      - ArrowController.js
+      - ArrowTeal_Unlit.mat
+      - Base.png
+      - CardController.js
+      - CardTapHandler.js
+      - Cone.mesh
+      - Cylinder.mesh
+      - GeneratedModels
+      - GeneratedModels/cartoon_trex.glb
+      - GeneratedModels/cartoon_trex.glb/.hidden
+      - GeneratedModels/cartoon_trex.glb/.hidden/Material_0
+      - GeneratedModels/cartoon_trex.glb/Materials
+      - GeneratedModels/cartoon_trex.glb/Materials/Material_0
+      - GeneratedModels/cartoon_trex.glb/Meshes
+      - GeneratedModels/cartoon_trex.glb/Meshes/geometry_0
+      - GeneratedModels/cartoon_trex.glb/Textures
+      - GeneratedModels/cartoon_trex.glb/Textures/Image_0
+      - HitArea_ImageMat.mat
+      - Image 2.mat
+      - Image 3.mat
+      - Image 4.mat
+      - Image 5.mat
+      - Image 6.mat
+      - Image 7.mat
+      - Image 8.mat
+      - Image.mat
+      - Image.png
+      - LocationManager.js
+      - MaterialParams.png
+      - Normal.png
+      - PBR.mat
+      - POIData.js
+      - ProximityDetector.js
+      - Rounded Image Material.lspkg
+      - Rounded Image Material.lspkg/Button_Material.mat
+      - Rounded Image Material.lspkg/Button_Material.ss_graph
+      - Rounded Image Material.lspkg/package.native
+      - Rounded Image Material.lspkg/texture.png
+      - Scripts
+      - Scripts/TapToSpawnDino.js
+      - TamilToggleScript.js
+      - flat.ss_graph
+      - image 2 (2).jpeg
+      - image 2.jpeg
+      - pbr.ss_graph
+      - simple_pbr.ss_graph
+      - uber_pbr.ss_graph
+      - unlit.ss_graph
+  options: 4
